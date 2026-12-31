@@ -1,0 +1,90 @@
+.custommark {
+  max-width: min(178px, 38vw);
+  max-height: 42px;
+  object-fit: contain;
+}
+.swatches,
+.discover,
+.deliveryForm > div {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.swatches button,
+.discover a,
+.deliveryForm button {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  border: 1px solid #cad4ce;
+  padding: 10px 14px;
+  border-radius: 24px;
+  font-size: 0.9rem;
+}
+.swatches button[aria-pressed="true"],
+.discover a:hover,
+.deliveryForm button {
+  background: #123929;
+  color: #fff;
+}
+.swatches i {
+  display: block;
+  width: 19px;
+  height: 19px;
+  border-radius: 50%;
+  border: 1px solid #ccc;
+}
+del {
+  opacity: 0.65;
+  font-size: 0.85em;
+  margin-right: 5px;
+}
+.measure {
+  white-space: pre-wrap;
+  font-family: monospace;
+  line-height: 2;
+  overflow-wrap: anywhere;
+}
+.discover h2 {
+  width: 100%;
+  margin-bottom: 14px;
+}
+.deliveryForm {
+  display: grid;
+  gap: 14px;
+  margin: 12px 0 20px;
+}
+.deliveryForm > div {
+  justify-content: space-between;
+}
+.deliveryForm :is(select, input) {
+  flex: 1;
+  min-width: 0;
+  max-width: 100%;
+  padding: 12px 10px;
+  border-radius: 6px;
+  font-size: 1rem;
+  border: 1px solid #cad4ce;
+  background: white;
+  color: #153027;
+}
+.consent {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  max-width: min(380px, 92vw);
+  background: white;
+  color: #112f25;
+  z-index: 90;
+  padding: 20px;
+  box-shadow: 0 6px 30px #0002;
+}
+footer .consent p,
+footer .consent button {
+  color: #112f25;
+  margin: 6px;
+}
+footer .consent button {
+  text-decoration: underline;
+}

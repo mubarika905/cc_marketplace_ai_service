@@ -1,0 +1,141 @@
+.joinFleece,
+.storeNotice {
+  background: #e6eedf;
+  padding: clamp(25px, 4vw, 70px) max(5vw, 22px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  color: #133b2e;
+}
+.joinFleece h2,
+.pairOffer h2 {
+  font-size: clamp(1.85rem, 3vw, 3.2rem);
+  line-height: 1.1;
+}
+.joinFleece p,
+.pairOffer small {
+  font-size: 0.94rem;
+  line-height: 1.5;
+  max-width: 420px;
+  margin-top: 10px;
+}
+.joinFleece form {
+  width: min(100%, 460px);
+}
+.joinFleece form div {
+  display: flex;
+  background: #fff;
+  border: 1px solid #bec9bb;
+  border-radius: 8px;
+  padding: 5px;
+}
+.joinFleece input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  padding: 10px;
+  background: #fff;
+  color: #123426;
+  font: inherit;
+}
+.joinFleece button,
+.storeNotice button {
+  background: #123426;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+.storeNotice {
+  padding-block: 14px;
+  position: sticky;
+  top: 0;
+  z-index: 21;
+}
+.pairOffer > div {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) minmax(280px, 1.5fr);
+  gap: clamp(10px, 2vw, 30px);
+  align-items: center;
+  margin-top: 24px;
+}
+.pairOffer img {
+  aspect-ratio: 4/5;
+  object-fit: cover;
+  width: 100%;
+  border-radius: 14px;
+}
+.pairOffer form {
+  display: grid;
+  gap: 14px;
+  min-width: 0;
+}
+.pairOffer .btn {
+  width: 100%;
+}
+.pairOffer select,
+.restock select {
+  border: 1px solid #b8c4b6;
+  border-radius: 7px;
+  padding: 12px;
+  background: white;
+  color: #123426;
+  font: inherit;
+  max-width: 100%;
+  min-width: 0;
+}
+.restock .under {
+  margin-left: 12px;
+}
+.credits {
+  padding: 13px;
+  background: #f2f6ef;
+  border-radius: 10px;
+  min-width: 0;
+}
+.credits summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.deliveryForm details.credits > input {
+  display: block;
+  width: 100%;
+  margin-top: 10px;
+}
+.deliveryForm .credits button {
+  margin-top: 12px;
+}
+.deliveryForm .remind,
+.credits label {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  margin-top: 10px;
+}
+.deliveryForm input[type="checkbox"] {
+  flex: none;
+  accent-color: #132f21;
+  width: 18px;
+  height: 18px;
+}
+.offerNote,
+.wishStatus {
+  font-size: 0.95rem;
+  color: #2f6248;
+  margin: 14px 0;
+}
+@media (max-width: 750px) {
+  .pairOffer > div {
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  }
+  .pairOffer form {
+    grid-column: 1/-1;
+  }
+  .joinFleece button {
+    padding: 10px 12px;
+  }
+}

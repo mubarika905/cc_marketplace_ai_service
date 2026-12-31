@@ -1,0 +1,155 @@
+.ftsAdmin aside {
+  overflow-y: auto;
+}
+.ftsAdmin .controls {
+  max-width: 900px;
+  display: grid;
+  gap: 20px;
+  overflow-wrap: anywhere;
+}
+.ftsAdmin .controls .card,
+.ftsAdmin .extras {
+  display: grid;
+  gap: 18px;
+  border-radius: 12px;
+  background: white;
+  padding: clamp(15px, 3vw, 32px);
+  border: 1px solid var(--line);
+  min-width: 0;
+}
+.ftsAdmin .controls details,
+.ftsAdmin .extras {
+  padding: 14px;
+  background: #f6f9f6;
+}
+.ftsAdmin summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.ftsAdmin :is(.controls, .extras) details[open] > :not(summary) {
+  margin-top: 15px;
+}
+.ftsAdmin :is(.controls, .extras) label {
+  display: block;
+  font-weight: 550;
+}
+.ftsAdmin :is(.controls, .extras) :is(input:not([type="checkbox"]), textarea) {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--line);
+  background: white;
+  font: inherit;
+  border-radius: 6px;
+  margin-top: 7px;
+  min-height: 44px;
+}
+.ftsAdmin .controls input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  display: inline;
+  vertical-align: middle;
+  accent-color: var(--ink);
+}
+.ftsAdmin .controls .assets [aria-pressed="true"] {
+  outline: 3px solid green;
+}
+.ftsAdmin .statline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.ftsAdmin .statline > div {
+  background: var(--tint);
+  border-radius: 8px;
+  padding: 16px;
+  flex: 1 0 135px;
+}
+.ftsAdmin .statline strong {
+  font-size: 1.4rem;
+}
+.ftsAdmin .controls .deskFilters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr));
+  align-items: end;
+  gap: 12px;
+  width: 100%;
+}
+.ftsAdmin .controls .deskFilters > * {
+  width: 100%;
+  min-width: 0;
+  flex: none;
+}
+.ftsAdmin .controls .deskFilters label {
+  display: grid;
+  align-content: end;
+  gap: 7px;
+  min-width: 0;
+}
+.ftsAdmin .controls .deskFilters button {
+  min-height: var(--control-height);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-control);
+  background: white;
+  padding: 0 14px;
+}
+.ftsAdmin .controls p {
+  white-space: pre-wrap;
+}
+.ftsAdmin .paper {
+  display: none;
+}
+@media (min-width: 991px) {
+  .ftsAdmin aside .group {
+    gap: 2px;
+    margin-top: 24px;
+  }
+  .ftsAdmin aside .group button {
+    min-height: 38px;
+    padding: 8px 14px;
+  }
+  .ftsAdmin aside .identity {
+    margin-top: 16px;
+  }
+}
+@media print {
+  body:has(.paper) * {
+    visibility: hidden;
+  }
+  body:has(.paper) .sheet[open] {
+    position: static;
+    transform: none;
+    overflow: visible;
+    max-height: none;
+    width: 100%;
+    height: auto;
+  }
+  body:has(.paper) .sheet::backdrop {
+    background: white;
+  }
+  .ftsAdmin .paper,
+  .ftsAdmin .paper * {
+    visibility: visible !important;
+  }
+  .ftsAdmin .paper {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: white;
+    color: black;
+    padding: 40px;
+  }
+  body.packing .paper span,
+  .paper .packTitle,
+  body.packing .invoiceTitle {
+    display: none;
+  }
+  body.packing .paper .packTitle {
+    display: block;
+  }
+  .ftsAdmin .paper p {
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 12px;
+  }
+}

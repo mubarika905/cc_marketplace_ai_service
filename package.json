@@ -1,0 +1,46 @@
+{
+  "name": "fittracksuite",
+  "private": true,
+  "scripts": {
+    "admin:user": "node --env-file-if-exists=.env.local scripts/admin-user.mjs",
+    "admin:local": "node scripts/admin-user.mjs --local",
+    "test:admin": "node scripts/admin-smoke.mjs && tsx scripts/inventory-test.mts && node scripts/customer-smoke.mjs",
+    "store:local": "node scripts/local-store.mjs",
+    "dev": "node scripts/local-store.mjs --dev",
+    "mail:local": "node scripts/local-mail.mjs",
+    "test:audit": "node --import tsx scripts/audit-test.mts",
+    "test:modules": "tsx scripts/modules-test.mts",
+    "test:portal": "node scripts/portal-test.mjs",
+    "test:phase6": "tsx scripts/ranks-test.mts && node scripts/phase6-test.mjs",
+    "test:phase4": "node scripts/phase4-test.mjs && tsx scripts/credits-test.mts",
+    "test:phases": "node scripts/phases-test.mjs",
+    "test:account": "node scripts/account-test.mjs",
+    "test:storefront": "tsx scripts/storefront-test.mts",
+    "build": "next build --webpack",
+    "start": "next start",
+    "build:preview": "node scripts/preview.mjs",
+    "seed": "node --env-file-if-exists=.env.local scripts/seed.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "latest",
+    "@fontsource/anton": "latest",
+    "cloudinary": "latest",
+    "lucide-react": "latest",
+    "mongodb": "latest",
+    "next": "16.5.3",
+    "react": "latest",
+    "react-dom": "latest",
+    "sharp": "latest",
+    "stripe": "latest",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@next/env": "16.5.3",
+    "@types/node": "^24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "mongodb-memory-server-core": "^12.1.0",
+    "tsx": "^4.23.16",
+    "typescript": "~5.9.3"
+  }
+}

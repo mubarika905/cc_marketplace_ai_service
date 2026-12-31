@@ -1,0 +1,7 @@
+.local/
+.env*
+.site-build/
+.openai/
+out/
+*.zip
+*.log

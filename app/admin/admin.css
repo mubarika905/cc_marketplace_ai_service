@@ -1,0 +1,947 @@
+.ftsAdmin {
+  --ink: #112f25;
+  --line: #dbe2dc;
+  --muted: #607269;
+  --tint: #eff4ef;
+  font-size: 1rem;
+  color: var(--ink);
+  background: #f6f8f5;
+  min-height: 100svh;
+}
+.ftsAdmin :is(h1, h2) {
+  font-family: "Inter Variable", Arial, sans-serif;
+  text-transform: none;
+  letter-spacing: -0.045em;
+  font-weight: 680;
+}
+.ftsAdmin h1 {
+  font-size: clamp(2rem, 3vw, 3rem);
+}
+.ftsAdmin h2 {
+  font-size: 1.5rem;
+}
+.ftsAdmin p,
+.ftsAdmin small {
+  color: var(--muted);
+  line-height: 1.5;
+}
+.ftsAdmin small {
+  font-size: 0.875rem;
+  display: block;
+  font-weight: 400;
+}
+.ftsAdmin aside :focus-visible {
+  outline-color: var(--lime);
+}
+.ftsAdmin button,
+.ftsAdmin a:not(.logo) {
+  gap: 9px;
+  font-weight: 600;
+  font-size: 0.925rem;
+  display: inline-flex;
+  align-items: center;
+}
+.ftsAdmin svg:not(.logo svg) {
+  width: 19px;
+  height: 19px;
+  flex: none;
+}
+.ftsAdmin .primary,
+.ftsAdmin .outline,
+.ftsAdmin .uploader {
+  border-radius: var(--radius-control);
+  min-height: var(--control-height);
+  padding: 0 18px;
+  background: var(--ink);
+  color: #fff;
+  justify-content: center;
+}
+.ftsAdmin .outline,
+.ftsAdmin .uploader {
+  background: #fff;
+  color: var(--ink);
+  border: 1px solid var(--line);
+}
+.ftsAdmin .primary:enabled:hover {
+  background: #26523d;
+}
+.ftsAdmin .outline:enabled:hover,
+.ftsAdmin .uploader:has(:enabled):hover {
+  background: var(--tint);
+  border-color: var(--accent);
+}
+.ftsAdmin [role="alert"],
+.ftsAdmin [role="status"] {
+  padding: 12px 16px;
+  border-radius: var(--radius-control);
+  font-size: 0.92rem;
+  margin: 12px 0;
+  background: #ddf5e2;
+  color: #1c5632;
+}
+.ftsAdmin [role="alert"] {
+  background: #ffede6;
+  color: #943818;
+}
+.ftsAdmin .eyeline {
+  font-size: 0.8rem;
+  font-weight: 650;
+  text-transform: uppercase;
+  letter-spacing: 0.11em;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.ftsAdmin.login {
+  display: grid;
+  grid-template-columns: 47% 53%;
+  background: #fff;
+}
+.ftsAdmin .loginPhoto {
+  background:
+    linear-gradient(0deg, #09231940, transparent 40%),
+    url("/campaign.webp") 78% center/cover;
+}
+.ftsAdmin .signin {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: min(100%, 474px);
+  margin: auto;
+  padding: 6vh 32px;
+  min-height: 100svh;
+  gap: 40px;
+}
+.ftsAdmin .signin h1 {
+  margin: 20px 0 12px;
+  font-size: clamp(2.8rem, 4.4vw, 4.2rem);
+}
+.ftsAdmin .signin p {
+  margin-bottom: 16px;
+}
+.ftsAdmin .signin form {
+  display: grid;
+  gap: 14px;
+  margin-top: 20px;
+}
+.ftsAdmin .signin form label {
+  display: grid;
+  gap: 7px;
+  color: var(--ink);
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+.ftsAdmin .signin form input {
+  width: 100%;
+}
+.ftsAdmin .signin button {
+  width: 100%;
+  height: 50px;
+}
+.ftsAdmin .signin .outline {
+  margin-top: 12px;
+}
+.ftsAdmin .split {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--muted);
+  font-size: 0.875rem;
+  margin: 24px 0;
+}
+.ftsAdmin .split:before,
+.ftsAdmin .split:after {
+  content: "";
+  height: 1px;
+  background: var(--line);
+  flex: 1;
+}
+.ftsAdmin.console {
+  display: grid;
+  grid-template-columns: 232px minmax(0, 1fr);
+}
+.ftsAdmin aside {
+  display: flex;
+  flex-direction: column;
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  padding: 30px 17px 24px;
+  background: var(--ink);
+  color: white;
+}
+.ftsAdmin aside .logo {
+  font-size: 1.45rem;
+  margin: 0 auto;
+}
+.ftsAdmin aside .logo svg {
+  color: var(--lime);
+}
+.ftsAdmin .group {
+  margin-top: 56px;
+  display: grid;
+  gap: 6px;
+}
+.ftsAdmin aside button,
+.ftsAdmin .identity span {
+  padding: 13px 16px;
+  justify-content: start;
+  gap: 12px;
+  color: #dfebe4;
+  border-radius: var(--radius-control);
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+}
+.ftsAdmin aside button:hover {
+  background: #ffffff12;
+}
+.ftsAdmin aside button[aria-pressed="true"] {
+  background: var(--lime);
+  color: var(--ink);
+}
+.ftsAdmin .identity {
+  margin-top: auto;
+  border-top: 1px solid #ffffff29;
+  padding-top: 12px;
+  font-size: 0.9rem;
+}
+.ftsAdmin .toolbar,
+.ftsAdmin .head,
+.ftsAdmin .enroll,
+.ftsAdmin .filtersA,
+.ftsAdmin .bottom,
+.ftsAdmin .save {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.ftsAdmin .desk {
+  --pad: clamp(20px, 3.8vw, 64px);
+  min-width: 0;
+}
+.ftsAdmin .toolbar {
+  padding: 0 var(--pad);
+  height: 76px;
+  background: #fff;
+  border-bottom: 1px solid var(--line);
+}
+.ftsAdmin .toolbar div {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.ftsAdmin .toolbar i {
+  border-radius: 50%;
+  width: 9px;
+  height: 9px;
+  background: #3e955f;
+  box-shadow: 0 0 0 4px #daf2e0;
+  margin: 0 5px;
+}
+.ftsAdmin .quick {
+  min-height: 64px;
+  padding: 0 var(--pad);
+  flex-wrap: nowrap;
+  gap: 10px;
+  background: #fff;
+  border-bottom: 1px solid var(--line);
+}
+.ftsAdmin .quick span {
+  min-width: 0;
+  margin-right: auto;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.ftsAdmin .quick button {
+  min-height: 42px;
+  padding: 0 12px;
+  border-radius: 10px;
+  white-space: nowrap;
+}
+.ftsAdmin .quick button:first-child {
+  width: 42px;
+  min-width: 42px;
+  padding: 0;
+}
+.ftsAdmin .quick button:hover {
+  background: var(--tint);
+}
+.ftsAdmin .toolbar button {
+  height: 44px;
+  width: 44px;
+  border-radius: 50%;
+}
+.ftsAdmin .toolbar button:hover {
+  background: var(--tint);
+}
+.ftsAdmin .body {
+  max-width: 1560px;
+  padding: 36px var(--pad);
+  margin: auto;
+}
+.ftsAdmin .body > .head {
+  margin-bottom: 24px;
+}
+.ftsAdmin .enroll {
+  border: 1px solid #cee5c7;
+  background: #e9f5df;
+  padding: 14px 20px;
+  font-size: 0.925rem;
+  border-radius: var(--radius-control);
+  margin-bottom: 28px;
+}
+.ftsAdmin .enroll button {
+  text-decoration: underline;
+  white-space: nowrap;
+}
+.ftsAdmin .stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+.ftsAdmin .stats > div,
+.ftsAdmin .records {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: 0 3px 6px #173d2605;
+}
+.ftsAdmin .stats > div {
+  padding: 18px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+.ftsAdmin .stats svg {
+  float: right;
+}
+.ftsAdmin .stats strong {
+  display: block;
+  font-size: 2rem;
+  margin-top: 8px;
+  color: var(--ink);
+}
+.ftsAdmin .records {
+  overflow: hidden;
+  margin-top: 20px;
+}
+.ftsAdmin .filtersA,
+.ftsAdmin .bottom {
+  padding: 18px 22px;
+  font-size: 0.92rem;
+}
+.ftsAdmin .filtersA label {
+  min-width: 0;
+  max-width: 390px;
+  flex: 1;
+  position: relative;
+}
+.ftsAdmin .filtersA svg {
+  position: absolute;
+  left: 13px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--muted);
+  pointer-events: none;
+}
+.ftsAdmin .filtersA input {
+  padding-left: 43px;
+}
+.ftsAdmin .filtersA select {
+  width: 15rem;
+  max-width: 46%;
+}
+.ftsAdmin .scroll {
+  overflow: auto;
+}
+.ftsAdmin table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  white-space: nowrap;
+  font-size: 0.9rem;
+}
+.ftsAdmin td,
+.ftsAdmin th {
+  border-bottom: 1px solid #e7ece7;
+  padding: 13px 16px;
+}
+.ftsAdmin th {
+  background: #f1f5f0;
+  color: var(--muted);
+  font-weight: 600;
+  font-size: 0.86rem;
+}
+.ftsAdmin tr > :first-child {
+  padding-left: 22px;
+}
+.ftsAdmin tbody tr {
+  cursor: pointer;
+}
+.ftsAdmin tbody tr:hover {
+  background: #f7faf6;
+}
+.ftsAdmin .prod {
+  display: flex;
+  align-items: center;
+  text-align: left;
+  gap: 14px;
+}
+.ftsAdmin .prod img {
+  width: 48px;
+  height: 60px;
+  flex: none;
+  border-radius: var(--radius-sm);
+}
+.ftsAdmin .prod span {
+  white-space: normal;
+  min-width: 175px;
+  max-width: 340px;
+  overflow-wrap: anywhere;
+}
+.ftsAdmin .tag {
+  display: inline-flex;
+  background: #eaf1ed;
+  color: #42594a;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  font-weight: 550;
+  font-size: 0.84rem;
+  text-transform: capitalize;
+}
+.ftsAdmin .tag:is([data-state="Low stock"], [data-state="Sold out"]),
+.ftsAdmin .low {
+  color: #ae4919;
+  font-weight: 600;
+}
+.ftsAdmin .tag:is([data-state="Low stock"], [data-state="Sold out"]) {
+  background: #fff0dd;
+}
+.ftsAdmin .tag:is([data-state="Approved"], [data-state="In stock"]) {
+  background: #dcf5d7;
+  color: #21502f;
+}
+.ftsAdmin .none {
+  padding: 44px;
+  text-align: center;
+}
+.ftsAdmin .orderEmpty {
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+}
+.ftsAdmin .orderEmpty h2,
+.ftsAdmin .orderEmpty p {
+  margin: 0;
+}
+.ftsAdmin .orderEmpty p {
+  max-width: 440px;
+}
+.ftsAdmin .orderEmpty .outline {
+  margin-top: 4px;
+}
+.ftsAdmin .bottom {
+  color: var(--muted);
+}
+.ftsAdmin .sheet {
+  width: min(100%, 590px);
+  padding: 0 var(--panel-gap);
+  overflow: auto;
+  scroll-padding-block: 92px 104px;
+}
+.ftsAdmin fieldset .head > strong:last-child {
+  flex: none;
+  white-space: nowrap;
+}
+.ftsAdmin .sheet > .head,
+.ftsAdmin .save {
+  position: sticky;
+  z-index: 2;
+  background: #fff;
+  top: 0;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--line);
+}
+.ftsAdmin .save {
+  top: auto;
+  bottom: 0;
+  border-top: 1px solid var(--line);
+  border-bottom: none;
+  justify-content: end;
+}
+.ftsAdmin fieldset {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+  padding: 22px 0;
+  border: 0;
+  margin: 0;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.ftsAdmin fieldset label {
+  display: grid;
+  gap: 6px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  min-width: 0;
+}
+.ftsAdmin fieldset p {
+  margin-top: 6px;
+  font-size: 0.92rem;
+}
+.ftsAdmin .pair,
+.ftsAdmin .counts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.ftsAdmin .counts {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 12px;
+}
+.ftsAdmin .counts input {
+  padding: 10px 6px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.ftsAdmin .images {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 12px 0;
+}
+.ftsAdmin .images > div {
+  display: flex;
+  flex-direction: column;
+  width: max(48px, calc((100% - 40px) / 5));
+  max-width: 86px;
+}
+.ftsAdmin .images img {
+  border-radius: var(--radius-sm);
+  aspect-ratio: 4/5;
+}
+.ftsAdmin .images button {
+  border-radius: var(--radius-sm);
+}
+.ftsAdmin .images button + button {
+  height: 44px;
+}
+.ftsAdmin .images > div:first-child img {
+  outline: 2px solid #207452;
+}
+.ftsAdmin fieldset .uploader {
+  width: fit-content;
+  position: relative;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  margin-bottom: 8px;
+  overflow: hidden;
+}
+.ftsAdmin .uploader input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+.ftsAdmin .uploader:focus-within {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+.ftsAdmin .uploader:has(:disabled) {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+@media (max-width: 760px) {
+  .ftsAdmin .sheet {
+    width: 100%;
+  }
+  .ftsAdmin .sheet > .head,
+  .ftsAdmin .save {
+    padding: 12px 0;
+  }
+  .ftsAdmin .save {
+    padding-bottom: calc(12px + env(safe-area-inset-bottom));
+  }
+}
+@media (max-height: 460px) {
+  .ftsAdmin .save {
+    position: static;
+  }
+  .ftsAdmin .sheet {
+    scroll-padding-bottom: 12px;
+  }
+}
+@media (max-width: 990px) {
+  .ftsAdmin.console {
+    display: block;
+  }
+  .ftsAdmin aside {
+    height: auto;
+    position: relative;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 16px;
+  }
+  .ftsAdmin aside .logo {
+    margin: 0;
+  }
+  .ftsAdmin .group {
+    grid-row: 2;
+    grid-column: span 2;
+    display: flex;
+    margin: 0;
+    justify-content: space-between;
+  }
+  .ftsAdmin .identity {
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+  .ftsAdmin .identity span {
+    display: none;
+  }
+  .ftsAdmin aside button {
+    padding: 8px 12px;
+  }
+  .ftsAdmin .toolbar {
+    height: 56px;
+  }
+  .ftsAdmin .body {
+    padding-top: 22px;
+  }
+}
+@media (max-width: 680px) {
+  .ftsAdmin.login {
+    display: block;
+  }
+  .ftsAdmin .loginPhoto {
+    display: none;
+  }
+  .ftsAdmin .signin {
+    padding: 36px 24px;
+  }
+  .ftsAdmin aside {
+    padding: 14px;
+    gap: 10px;
+  }
+  .ftsAdmin aside .logo {
+    font-size: 1.2rem;
+  }
+  .ftsAdmin .identity button {
+    gap: 6px;
+    padding-inline: 6px;
+  }
+  .ftsAdmin .group button {
+    padding: 9px;
+    font-size: 0.875rem;
+    gap: 4px;
+  }
+  .ftsAdmin .group button svg {
+    display: block;
+    width: 17px;
+    height: 17px;
+    flex: 0 0 auto;
+  }
+  .ftsAdmin .stats svg {
+    display: block;
+    width: 18px;
+    height: 18px;
+  }
+  .ftsAdmin .desk {
+    --pad: 14px;
+  }
+  .ftsAdmin .toolbar div {
+    gap: 6px;
+  }
+  .ftsAdmin .toolbar .eyeline {
+    letter-spacing: 0.05em;
+    font-size: 0.74rem;
+  }
+  .ftsAdmin .filtersA {
+    padding: 12px;
+    flex-wrap: wrap;
+  }
+  .ftsAdmin .filtersA label {
+    min-width: 100%;
+  }
+  .ftsAdmin .filtersA select {
+    max-width: 100%;
+    width: 100%;
+  }
+  .ftsAdmin .stats {
+    gap: 5px;
+  }
+  .ftsAdmin .stats > div {
+    font-size: 0.84rem;
+    padding: 9px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .ftsAdmin .stats strong {
+    font-size: 1.5rem;
+  }
+  .ftsAdmin .primary {
+    padding: 0 11px;
+    font-size: 0.875rem;
+  }
+  .ftsAdmin .enroll {
+    padding: 12px;
+    flex-wrap: wrap;
+  }
+  .ftsAdmin .counts {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .ftsAdmin .tag {
+    font-size: 0.8rem;
+  }
+}
+@media (max-width: 540px) {
+  .ftsAdmin .pair {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+/* Keep each record's labels visible when a table would scroll sideways. */
+@media (max-width: 840px) {
+  .ftsAdmin table,
+  .ftsAdmin tbody {
+    display: block;
+    white-space: normal;
+  }
+  .ftsAdmin thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .ftsAdmin tbody tr {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 12px 8px;
+    position: relative;
+    padding: 16px;
+    border-block: 1px solid var(--line);
+  }
+  .ftsAdmin tbody tr + tr {
+    border-top: 0;
+  }
+  .ftsAdmin tbody tr > td {
+    grid-column: span 3;
+    padding: 0;
+    border: none;
+    overflow-wrap: anywhere;
+  }
+  .ftsAdmin tbody tr > td:first-child {
+    grid-column: 1 / -1;
+    padding: 0 24px 0 0;
+  }
+  .ftsAdmin tbody tr > td:last-child {
+    position: absolute;
+    top: 20px;
+    right: 12px;
+  }
+  .ftsAdmin tbody tr > td.units {
+    grid-column: span 1;
+  }
+  .ftsAdmin td[data-label]::before {
+    content: attr(data-label);
+    display: block;
+    margin-bottom: 3px;
+    color: var(--muted);
+    font-size: 0.8rem;
+  }
+  .ftsAdmin .prod span {
+    min-width: 0;
+    max-width: none;
+  }
+  .ftsAdmin td button {
+    min-height: 44px;
+    justify-content: flex-start;
+    text-align: left;
+    max-width: 100%;
+  }
+  .ftsAdmin .bottom {
+    flex-wrap: wrap;
+    padding: 14px 16px;
+  }
+}
+@media (max-width: 420px) {
+  .ftsAdmin tbody tr > td.units {
+    grid-column: span 2;
+  }
+}
+.ftsAdmin.console { min-height: 100svh; }
+@media (max-width: 990px) {
+  .ftsAdmin.console { position: relative; display: block; }
+  .ftsAdmin.console aside {
+    position: relative;
+    z-index: 5;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 12px 16px;
+    padding: 14px clamp(16px, 3vw, 28px);
+    overflow: visible;
+  }
+  .ftsAdmin.console aside .logo { margin: 0; }
+  .ftsAdmin.console aside .identity { margin: 0; padding: 0; border: 0; }
+  .ftsAdmin.console aside .identity span { display: none; }
+  .ftsAdmin.console aside .identity button { padding: 8px 10px; }
+  .ftsAdmin.console aside .group { display: none; grid-column: 1 / -1; margin: 0; }
+  .ftsAdmin.console.drawerOpen aside .group {
+    position: absolute;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    top: 100%; left: 0; right: 0;
+    max-height: min(70svh, 620px);
+    overflow-y: auto;
+    padding: 18px clamp(16px, 3vw, 28px) 24px;
+    background: var(--ink);
+    box-shadow: 0 18px 30px #0d241c30;
+  }
+  .ftsAdmin.console.drawerOpen aside .group > div { min-width: 0; }
+  .ftsAdmin.console.drawerOpen aside .group button {
+    width: 100%; justify-content: flex-start; padding: 9px 10px; text-align: left;
+  }
+  .ftsAdmin .desk { min-width: 0; }
+  .ftsAdmin .quick {
+    flex-wrap: wrap;
+    min-height: 56px;
+    padding: 8px clamp(16px, 3vw, 28px);
+    gap: 8px 12px;
+    background: #fff;
+    border-bottom: 1px solid var(--line);
+  }
+  .ftsAdmin .quick span { order: 0; width: auto; flex: 1; }
+  .ftsAdmin .quick button { min-height: 42px; }
+  .ftsAdmin .toolbar { padding-inline: clamp(16px, 3vw, 28px); }
+  .ftsAdmin .body { padding-inline: clamp(16px, 3vw, 28px); }
+}
+@media (max-width: 600px) {
+  .ftsAdmin.console aside { padding: 12px 14px; }
+  .ftsAdmin.console aside .logo { font-size: 1.05rem; }
+  .ftsAdmin.console aside .identity button { min-height: 40px; }
+  .ftsAdmin.console.drawerOpen aside .group {
+    grid-template-columns: minmax(0, 1fr); gap: 10px; padding: 14px;
+  }
+  .ftsAdmin.console.drawerOpen aside .group > div {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3px;
+  }
+  .ftsAdmin.console.drawerOpen aside .group small { grid-column: 1 / -1; }
+  .ftsAdmin.console.drawerOpen aside .group button { font-size: 0.84rem; }
+  .ftsAdmin .quick { gap: 4px 8px; padding: 6px 12px; }
+  .ftsAdmin .quick span { flex-basis: calc(100% - 52px); font-size: 0.82rem; }
+  .ftsAdmin .quick button { min-height: 40px; font-size: 0.84rem; }
+  .ftsAdmin .quick button svg { width: 17px; height: 17px; }
+  .ftsAdmin .toolbar { height: 52px; padding-inline: 12px; }
+  .ftsAdmin .toolbar a { font-size: 0.82rem; }
+  .ftsAdmin .body { padding: 18px 12px 30px; }
+  .ftsAdmin .body > .head { align-items: flex-start; }
+  .ftsAdmin .body > .head h1 { font-size: 1.9rem; }
+  .ftsAdmin .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ftsAdmin .stats > div { min-width: 0; }
+  .ftsAdmin .stats strong { font-size: clamp(1.3rem, 6vw, 2rem); overflow-wrap: anywhere; }
+  .ftsAdmin .stats > div:last-child { grid-column: 1 / -1; }
+}
+@media (min-width: 991px) {
+  .ftsAdmin.console.fold {
+    grid-template-columns: 76px minmax(0, 1fr);
+  }
+  .ftsAdmin.console.fold aside {
+    display: flex;
+    align-items: stretch;
+    padding: 24px 8px;
+  }
+  .ftsAdmin.console.fold aside .logo {
+    justify-content: center;
+    margin: 0;
+    font-size: 0;
+  }
+  .ftsAdmin.console.fold aside .logo svg { width: 38px; }
+  .ftsAdmin.console.fold aside .group { margin-top: 26px; }
+  .ftsAdmin.console.fold aside .group small,
+  .ftsAdmin.console.fold aside .identity span { display: none; }
+  .ftsAdmin.console.fold aside .group button,
+  .ftsAdmin.console.fold aside .identity button {
+    justify-content: center;
+    gap: 0;
+    padding: 10px 0;
+    font-size: 0;
+  }
+  .ftsAdmin.console.fold aside .identity button { margin: 8px auto 0; }
+}
+
+@media (max-width: 840px) {
+  .ftsAdmin .adminUsers tbody tr > td:last-child {
+    position: static;
+  }
+  .ftsAdmin .adminUsers tbody tr > td:first-child {
+    padding-right: 0;
+  }
+}
+
+.ftsAdmin .adminName {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.ftsAdmin .quick .currentAdmin {
+  max-width: min(240px, 100%);
+  color: var(--ink);
+  background: var(--tint);
+}
+.ftsAdmin .adminSummary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-block: 16px;
+  overflow-wrap: anywhere;
+}
+.ftsAdmin .adminSummary button {
+  padding: 10px 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-control);
+}
+
+.ftsAdmin .adminUsers tr { cursor: default; }
+.ftsAdmin .adminActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+}
+.ftsAdmin .adminActions button {
+  min-height: 40px;
+  font-weight: 600;
+}
+.ftsAdmin .adminActions button:hover { text-decoration: underline; }
+.ftsAdmin .adminActions .removeAdmin { color: #a12727; }
+.ftsAdmin .tag.suspended { color: #853f11; background: #fff0d9; }
+.ftsAdmin .primary.removeAdmin { color: white; background: #a12727; }
+@media (max-width: 840px) {
+  .ftsAdmin .adminUsers tbody tr > td:last-child { grid-column: 1 / -1; }
+}
+
+.ftsAdmin .signin form label.showPassword {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+.ftsAdmin .signin form .showPassword input {
+  width: 18px;
+  height: 18px;
+  min-height: 0;
+  padding: 0;
+}

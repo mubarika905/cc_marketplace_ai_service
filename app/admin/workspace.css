@@ -1,0 +1,87 @@
+.ftsAdmin .assets {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
+  gap: 12px;
+  margin: 12px 0;
+}
+.ftsAdmin .assets.large {
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 18px;
+  margin-top: 26px;
+}
+.ftsAdmin .assets img {
+  aspect-ratio: 4/5;
+  border-radius: 10px;
+  width: 100%;
+}
+.ftsAdmin .assets a {
+  align-items: start;
+  flex-direction: column;
+}
+.ftsAdmin .head .uploader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  position: relative;
+  overflow: hidden;
+}
+.ftsAdmin .head .uploader input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+.ftsAdmin aside {
+  overflow-y: auto;
+}
+.ftsAdmin .records td:first-child button {
+  white-space: normal;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 990px) {
+  .ftsAdmin .group {
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 4px;
+  }
+  .ftsAdmin .group button {
+    justify-content: center;
+    gap: 4px;
+    padding: 8px 2px;
+    font-size: 0.87rem;
+  }
+  .ftsAdmin .group button svg {
+    display: none;
+  }
+}
+@media (max-width: 420px) {
+  .ftsAdmin .group {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: start;
+  }
+  .ftsAdmin .group button {
+    padding: 6px 9px;
+  }
+}
+.ftsAdmin .quick,.flow{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.ftsAdmin .quick{padding:12px 0;font-size:13px}
+.ftsAdmin .quick span{margin-right:auto}
+.ftsAdmin .group small{display:block;padding:14px 10px 5px;text-transform:uppercase;letter-spacing:.12em}
+.ftsAdmin .group button{width:100%}
+.ftsAdmin .work{min-width:0;grid-template-columns:minmax(0,1fr)}
+.ftsAdmin .work article{padding:15px 0;border-top:1px solid #ddd;display:grid;gap:12px;min-width:0}
+.ftsAdmin .work article button{justify-self:start}
+.ftsAdmin .flow>*{max-width:100%;min-width:0;flex:1 1 135px}
+@media(min-width:991px){.ftsAdmin.console.fold{grid-template-columns:minmax(0,1fr)}.ftsAdmin.fold aside{display:none}}
+@media(max-width:990px){.ftsAdmin.console aside .group{display:none}.ftsAdmin.console.drawerOpen aside .group{display:block;max-height:54vh;overflow-y:auto;grid-column:1/-1}.ftsAdmin.console aside{height:auto}.ftsAdmin .quick span{width:100%;order:3}}
+.ftsAdmin .group>div{display:grid;gap:4px}.ftsAdmin .group{margin-top:18px}
+.ftsAdmin .controls.work :is(input:not([type=checkbox]),select,textarea,form,details,.card,.flow){max-width:100%;min-width:0;box-sizing:border-box}
+.ftsAdmin .controls.work form{display:grid;gap:14px}
+.ftsAdmin .controls.work label{display:grid;gap:7px;min-width:0}
+.ftsAdmin .controls.work :is(summary,article,button,p,pre){overflow-wrap:anywhere;white-space:normal}
+.ftsAdmin .controls.work article pre{white-space:pre-wrap}
+.ftsAdmin .controls.work .assets img{max-width:100%}
+@media(max-width:990px){.ftsAdmin.console aside .group>div{min-width:0}.ftsAdmin.console .group>div button{justify-content:flex-start}.ftsAdmin.console aside{grid-template-columns:minmax(0,1fr) auto}.ftsAdmin .desk{min-width:0}}

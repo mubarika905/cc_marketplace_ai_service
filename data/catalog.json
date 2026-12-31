@@ -1,0 +1,134 @@
+[
+  {
+    "slug": "mens-fleece-hoodie",
+    "name": "Men’s Essential Fleece Hoodie",
+    "gender": "Men",
+    "category": "hoodies",
+    "color": "Heather Grey",
+    "price": 68,
+    "description": "A roomy pullover with dropped shoulders, a generous hood and a single front pouch.",
+    "image": "/item-1.webp",
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"]
+  },
+  {
+    "slug": "womens-wide-leg-fleece-sweatpants",
+    "name": "Women’s Wide-Leg Fleece Sweatpants",
+    "gender": "Women",
+    "category": "sweatpants",
+    "color": "Espresso",
+    "price": 62,
+    "description": "A relaxed high waist and a wide, open hem give these fleece pants an easy drape over sneakers.",
+    "image": "/item-2.webp",
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"]
+  },
+  {
+    "slug": "mens-fleece-shorts",
+    "name": "Men’s Everyday Fleece Shorts",
+    "gender": "Men",
+    "category": "shorts",
+    "color": "Pine",
+    "price": 42,
+    "description": "Pull-on fleece sweat shorts with a relaxed leg and deep side pockets. Cut just above the knee.",
+    "image": "/item-3.webp",
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"]
+  },
+  {
+    "slug": "womens-matching-sweat-set",
+    "name": "Women’s Relaxed Sweat Set",
+    "gender": "Women",
+    "category": "sets",
+    "color": "Dusty Rose",
+    "price": 112,
+    "description": "A slouchy hoodie and matching sweatpants in soft rose. Both pieces are included in your selected size.",
+    "image": "/item-4.webp",
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"]
+  },
+  {
+    "slug": "womens-fleece-hoodie",
+    "name": "Women’s Oversized Fleece Hoodie",
+    "gender": "Women",
+    "category": "hoodies",
+    "color": "Oatmeal",
+    "price": 68,
+    "description": "A soft heathered pullover with a drawcord hood, extra room through the sleeves and ribbed cuffs.",
+    "image": "/item-5.webp",
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"]
+  },
+  {
+    "slug": "mens-cargo-fleece-sweatpants",
+    "name": "Men’s Fleece Cargo Sweatpants",
+    "gender": "Men",
+    "category": "sweatpants",
+    "color": "Black",
+    "price": 72,
+    "description": "A tapered jogger silhouette with roomy cargo pockets on both legs and gathered ankle cuffs.",
+    "image": "/item-6.webp",
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"]
+  },
+  {
+    "slug": "womens-fleece-shorts",
+    "name": "Women’s Drawcord Fleece Shorts",
+    "gender": "Women",
+    "category": "shorts",
+    "color": "Heather Grey",
+    "price": 42,
+    "description": "A soft elastic waist, adjustable drawcord and curved pockets make these a comfortable everyday pair.",
+    "image": "/item-7.webp",
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"]
+  },
+  {
+    "slug": "mens-matching-sweat-set",
+    "name": "Men’s Essential Sweat Set",
+    "gender": "Men",
+    "category": "sets",
+    "color": "Pine",
+    "price": 118,
+    "description": "A pullover hoodie and relaxed sweatpants in the same deep green. One size selection covers both pieces.",
+    "image": "/item-8.webp",
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"]
+  },
+  {
+    "slug": "mens-fleece-tracksuit",
+    "name": "Men’s Zip Fleece Tracksuit",
+    "gender": "Men",
+    "category": "tracksuits",
+    "color": "Midnight Navy",
+    "price": 128,
+    "description": "A stand-collar track jacket with a full zip and matching fleece pants. Both pieces come in the same size.",
+    "image": "/item-9.webp",
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"]
+  },
+  {
+    "slug": "womens-fleece-tracksuit",
+    "name": "Women’s Zip Fleece Tracksuit",
+    "gender": "Women",
+    "category": "tracksuits",
+    "color": "Glacier",
+    "price": 128,
+    "description": "A full-zip jacket with a high collar and matching track pants. Both pieces come in the same size.",
+    "image": "/item-10.webp",
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"]
+  },
+  {
+    "slug": "mens-fleece-shirt",
+    "name": "Men’s Utility Fleece Shirt",
+    "gender": "Men",
+    "category": "shirts",
+    "color": "Cocoa",
+    "price": 74,
+    "description": "A button-up fleece shirt with a structured collar and two flap pockets. Wear it open over a tee or buttoned up.",
+    "image": "/item-11.webp",
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"]
+  },
+  {
+    "slug": "womens-fleece-shirt",
+    "name": "Women’s Fleece Overshirt",
+    "gender": "Women",
+    "category": "shirts",
+    "color": "Ivory",
+    "price": 74,
+    "description": "A soft, textured overshirt with a relaxed fit and roomy chest pockets. Easy to layer over a T-shirt.",
+    "image": "/item-12.webp",
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"]
+  }
+]
